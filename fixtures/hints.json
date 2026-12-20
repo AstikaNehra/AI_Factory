@@ -1,0 +1,7 @@
+{
+  "_note": "SYNTHETIC dimension scores used by the mock model. Chosen for the test fixture; not market data.",
+  "components": {"pain": 4, "time_or_money_saved": 4, "reachable_user_base": 4, "repeat_use": 4, "market_gap": 3, "revenue_potential": 3},
+  "feasibility": 4,
+  "segment": "individuals tracking small daily spending",
+  "measurable_benefit": "SYNTHETIC HYPOTHESIS: log an expense in under 15 seconds and see monthly totals without a spreadsheet"
+}

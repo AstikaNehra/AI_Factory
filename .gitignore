@@ -1,0 +1,13 @@
+# runtime state, keys, tokens, databases: never commit
+workspace/
+workspace_*/
+build/
+*.db
+*.db-shm
+*.db-wal
+.approval.key
+.dashboard_token
+.env*
+__pycache__/
+*.pyc
+.DS_Store

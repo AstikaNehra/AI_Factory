@@ -1,0 +1,71 @@
+{
+ "_note": "SYNTHETIC mock-model judgments for components that evidence alone cannot support. Not market data.",
+ "expenses": {
+  "label": "Expense logging",
+  "slug": "pocket-expenses",
+  "keywords": [
+   "expense",
+   "expenses",
+   "spends",
+   "spending",
+   "cash",
+   "totals",
+   "csv",
+   "bank",
+   "sign-up"
+  ],
+  "hints": {
+   "time_or_money_saved": 5,
+   "reachable_user_base": 5,
+   "market_gap": 4,
+   "revenue_potential": 4
+  },
+  "feasibility": 4,
+  "segment": "individuals tracking small daily spending",
+  "measurable_benefit": "SYNTHETIC HYPOTHESIS: log an expense in under 15 seconds and see monthly totals without a spreadsheet"
+ },
+ "invoices": {
+  "label": "Weekly invoice checklist",
+  "slug": "invoice-checklist",
+  "keywords": [
+   "invoice",
+   "invoicing",
+   "billing",
+   "checklist",
+   "timesheet",
+   "timesheets",
+   "freelancers"
+  ],
+  "hints": {
+   "time_or_money_saved": 5,
+   "reachable_user_base": 4,
+   "market_gap": 3,
+   "revenue_potential": 3
+  },
+  "feasibility": 4,
+  "segment": "freelancers who invoice weekly",
+  "measurable_benefit": "SYNTHETIC HYPOTHESIS: complete the weekly invoice routine with zero missed steps"
+ },
+ "medicine": {
+  "label": "Daily medicine tracking",
+  "slug": "pill-tracker",
+  "keywords": [
+   "tablet",
+   "tablets",
+   "pill",
+   "medicine",
+   "medicines",
+   "reminder",
+   "alarm"
+  ],
+  "hints": {
+   "time_or_money_saved": 5,
+   "reachable_user_base": 4,
+   "market_gap": 4,
+   "revenue_potential": 4
+  },
+  "feasibility": 4,
+  "segment": "people managing daily medicines",
+  "measurable_benefit": "SYNTHETIC HYPOTHESIS: know within 2 seconds whether today's dose was taken"
+ }
+}

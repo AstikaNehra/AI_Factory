@@ -1,0 +1,6 @@
+{
+ "_note": "MOCK channel registry. A channel whose granted scopes do not cover required_scopes gets a manual post pack instead of an automated post.",
+ "x_mock": {"label": "Short text channel (mock)", "char_limit": 280, "granted_scopes": ["post"], "required_scopes": ["post"]},
+ "shorts_mock": {"label": "Short video channel (mock)", "char_limit": 100, "granted_scopes": ["upload"], "required_scopes": ["upload"]},
+ "photo_mock": {"label": "Photo/video feed channel (mock, scope missing)", "char_limit": 2200, "granted_scopes": [], "required_scopes": ["publish"]}
+}

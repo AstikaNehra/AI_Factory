@@ -1,0 +1,596 @@
+{
+  "when": "2026-12-20 00:04:42",
+  "totals": {
+    "run": 117,
+    "pass": 117,
+    "fail": 0,
+    "not_run": 0
+  },
+  "results": [
+    {
+      "id": "?",
+      "name": "test approve via dashboard form and html escaping",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test bad token and lockout",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test binds loopback only",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test csrf required on mutation",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test cycle post idempotency and dry run default",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test host header rebinding defense",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test mutations blocked in design only",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test pagination cap and config hides workspace",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test pause with csrf and cookie flags",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test session expiry",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test token file is 0600",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test unauthenticated denied",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test backup restore roundtrip never overwrites",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test restart reclaims expired lease",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test restart resumes unfinished cycle",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test distinct product identities",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test flutter scaffold is labelled unverified",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test quota counts outbound sends",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test A04b mau includes 25 day old session",
+      "result": "PASS"
+    },
+    {
+      "id": "?",
+      "name": "test A04c import only known products and is idempotent",
+      "result": "PASS"
+    },
+    {
+      "id": "A01",
+      "name": "real maintenance cycle over built products",
+      "result": "PASS"
+    },
+    {
+      "id": "A01",
+      "name": "retention exact numerator and denominator",
+      "result": "PASS"
+    },
+    {
+      "id": "A02",
+      "name": "incomplete cohorts are excluded or unknown never zero",
+      "result": "PASS"
+    },
+    {
+      "id": "A03",
+      "name": "no data is null not zero",
+      "result": "PASS"
+    },
+    {
+      "id": "A04",
+      "name": "crash free denominator is sessions and dau wau mau windows",
+      "result": "PASS"
+    },
+    {
+      "id": "A05",
+      "name": "classification rules",
+      "result": "PASS"
+    },
+    {
+      "id": "A05",
+      "name": "prompt injection in feedback changes nothing",
+      "result": "PASS"
+    },
+    {
+      "id": "A05",
+      "name": "sending replies is not possible",
+      "result": "PASS"
+    },
+    {
+      "id": "A05",
+      "name": "triage creates scoped issues dedupes and drafts only",
+      "result": "PASS"
+    },
+    {
+      "id": "A06",
+      "name": "drill refuses unknown product and denies when killed",
+      "result": "PASS"
+    },
+    {
+      "id": "A06",
+      "name": "repro fails then patch passes and review approves",
+      "result": "PASS"
+    },
+    {
+      "id": "A07",
+      "name": "notifications need consent",
+      "result": "PASS"
+    },
+    {
+      "id": "CEO",
+      "name": "growth needs enough installs",
+      "result": "PASS"
+    },
+    {
+      "id": "CEO",
+      "name": "outcomes",
+      "result": "PASS"
+    },
+    {
+      "id": "CEO",
+      "name": "priority s1 beats growth and improve beats grow",
+      "result": "PASS"
+    },
+    {
+      "id": "DRY",
+      "name": "dry run writes nothing",
+      "result": "PASS"
+    },
+    {
+      "id": "E2E",
+      "name": "manifest hashes match files",
+      "result": "PASS"
+    },
+    {
+      "id": "E2E",
+      "name": "pipeline stops at approval",
+      "result": "PASS"
+    },
+    {
+      "id": "M03",
+      "name": "content change after approval requires new approval",
+      "result": "PASS"
+    },
+    {
+      "id": "M03",
+      "name": "changed artifact digest invalidates",
+      "result": "PASS"
+    },
+    {
+      "id": "M04",
+      "name": "approved deploy is mock not live",
+      "result": "PASS"
+    },
+    {
+      "id": "M08",
+      "name": "nothing deployed before approval",
+      "result": "PASS"
+    },
+    {
+      "id": "MED01",
+      "name": "full flow requires three separate approvals and one manual step",
+      "result": "PASS"
+    },
+    {
+      "id": "MED01",
+      "name": "video rendered and validated for real",
+      "result": "PASS"
+    },
+    {
+      "id": "MED02",
+      "name": "store state machine forbids skipping review",
+      "result": "PASS"
+    },
+    {
+      "id": "MED03",
+      "name": "caption rules",
+      "result": "PASS"
+    },
+    {
+      "id": "MED03",
+      "name": "good video passes and each defect is caught",
+      "result": "PASS"
+    },
+    {
+      "id": "MED04",
+      "name": "store listing limits and claims",
+      "result": "PASS"
+    },
+    {
+      "id": "MED05",
+      "name": "manual done only valid for waiting task",
+      "result": "PASS"
+    },
+    {
+      "id": "MED06",
+      "name": "missing scope channel gets manual pack not a post",
+      "result": "PASS"
+    },
+    {
+      "id": "MED07",
+      "name": "approved social content change invalidates approval",
+      "result": "PASS"
+    },
+    {
+      "id": "MED07",
+      "name": "duplicate post suppressed and cancel rules",
+      "result": "PASS"
+    },
+    {
+      "id": "MED07",
+      "name": "post validation",
+      "result": "PASS"
+    },
+    {
+      "id": "MED08",
+      "name": "store pack contents and honesty labels",
+      "result": "PASS"
+    },
+    {
+      "id": "MED09",
+      "name": "rollback plan has owner triggers and admits not automated",
+      "result": "PASS"
+    },
+    {
+      "id": "MED10",
+      "name": "verify deploy catches provider mismatch",
+      "result": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "static accessibility checks",
+      "result": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "checker catches broken link missing h1 external script and claims",
+      "result": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "sites pass checks for both products",
+      "result": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "privacy page is marked draft and matches behaviour",
+      "result": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "each product has own artifacts and passing tests",
+      "result": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "second cycle builds the second product and third validates",
+      "result": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "second product deploy needs its own approval",
+      "result": "PASS"
+    },
+    {
+      "id": "R01",
+      "name": "prohibited source denied",
+      "result": "PASS"
+    },
+    {
+      "id": "R01",
+      "name": "research task rejects reddit item",
+      "result": "PASS"
+    },
+    {
+      "id": "R01",
+      "name": "fixture has 20 items and two prohibited sources rejected",
+      "result": "PASS"
+    },
+    {
+      "id": "R02",
+      "name": "independent source dedup",
+      "result": "PASS"
+    },
+    {
+      "id": "R02",
+      "name": "jaccard threshold boundaries",
+      "result": "PASS"
+    },
+    {
+      "id": "R02",
+      "name": "near duplicates and same group collapse",
+      "result": "PASS"
+    },
+    {
+      "id": "R03",
+      "name": "exact scores",
+      "result": "PASS"
+    },
+    {
+      "id": "R03",
+      "name": "cluster scores are exact and evidence derived",
+      "result": "PASS"
+    },
+    {
+      "id": "R04",
+      "name": "gate thresholds",
+      "result": "PASS"
+    },
+    {
+      "id": "R04",
+      "name": "unknown evidence blocks build",
+      "result": "PASS"
+    },
+    {
+      "id": "R04",
+      "name": "gate beats rank single source type fails",
+      "result": "PASS"
+    },
+    {
+      "id": "R04",
+      "name": "unknown recurrence gives unknown score",
+      "result": "PASS"
+    },
+    {
+      "id": "R05",
+      "name": "demand estimate never invents numbers",
+      "result": "PASS"
+    },
+    {
+      "id": "R06",
+      "name": "founder idea intake validation and duplicates",
+      "result": "PASS"
+    },
+    {
+      "id": "R07",
+      "name": "synthetic labeling",
+      "result": "PASS"
+    },
+    {
+      "id": "R08",
+      "name": "founder idea cannot skip the evidence gate",
+      "result": "PASS"
+    },
+    {
+      "id": "R08",
+      "name": "intake blocked when killed",
+      "result": "PASS"
+    },
+    {
+      "id": "R09",
+      "name": "all candidates built or failing means validate not rebuild",
+      "result": "PASS"
+    },
+    {
+      "id": "S01",
+      "name": "design only denies tools",
+      "result": "PASS"
+    },
+    {
+      "id": "S02",
+      "name": "path traversal and symlink denied",
+      "result": "PASS"
+    },
+    {
+      "id": "S03",
+      "name": "no arbitrary shell or fetch",
+      "result": "PASS"
+    },
+    {
+      "id": "S05",
+      "name": "audit is append only",
+      "result": "PASS"
+    },
+    {
+      "id": "S05",
+      "name": "secrets redacted in audit",
+      "result": "PASS"
+    },
+    {
+      "id": "S08",
+      "name": "expired approval fails",
+      "result": "PASS"
+    },
+    {
+      "id": "S08",
+      "name": "only founder can approve",
+      "result": "PASS"
+    },
+    {
+      "id": "S08",
+      "name": "tampered approval fails",
+      "result": "PASS"
+    },
+    {
+      "id": "S09",
+      "name": "approval replay fails",
+      "result": "PASS"
+    },
+    {
+      "id": "S10",
+      "name": "denied approval not retried",
+      "result": "PASS"
+    },
+    {
+      "id": "S11",
+      "name": "quota fails closed",
+      "result": "PASS"
+    },
+    {
+      "id": "S12",
+      "name": "no paid fallback or spend",
+      "result": "PASS"
+    },
+    {
+      "id": "S13",
+      "name": "network denied",
+      "result": "PASS"
+    },
+    {
+      "id": "S14",
+      "name": "kill switch blocks writes",
+      "result": "PASS"
+    },
+    {
+      "id": "S14",
+      "name": "pause stops workers",
+      "result": "PASS"
+    },
+    {
+      "id": "W01",
+      "name": "dependency ordering",
+      "result": "PASS"
+    },
+    {
+      "id": "W01",
+      "name": "failed dependency blocks dependents",
+      "result": "PASS"
+    },
+    {
+      "id": "W02",
+      "name": "independent tasks claimable in parallel",
+      "result": "PASS"
+    },
+    {
+      "id": "W03",
+      "name": "duplicate cycle prevented under concurrency",
+      "result": "PASS"
+    },
+    {
+      "id": "W04",
+      "name": "stale lease recovered",
+      "result": "PASS"
+    },
+    {
+      "id": "W05",
+      "name": "transient provider error retries without duplicate",
+      "result": "PASS"
+    },
+    {
+      "id": "W05",
+      "name": "bounded retries",
+      "result": "PASS"
+    },
+    {
+      "id": "W06",
+      "name": "timeout becomes unknown then reconciles without duplicate",
+      "result": "PASS"
+    },
+    {
+      "id": "W07",
+      "name": "cancel",
+      "result": "PASS"
+    },
+    {
+      "id": "W07",
+      "name": "cancel during run is not overwritten",
+      "result": "PASS"
+    },
+    {
+      "id": "W08",
+      "name": "missed cycles coalesce and duplicates blocked",
+      "result": "PASS"
+    },
+    {
+      "id": "W08",
+      "name": "one active cycle at a time",
+      "result": "PASS"
+    },
+    {
+      "id": "W09",
+      "name": "invalid model output blocks task",
+      "result": "PASS"
+    },
+    {
+      "id": "W09",
+      "name": "model call cap",
+      "result": "PASS"
+    },
+    {
+      "id": "W09",
+      "name": "model repair once then human review",
+      "result": "PASS"
+    },
+    {
+      "id": "W10",
+      "name": "maintenance blocks new build cycle until done",
+      "result": "PASS"
+    },
+    {
+      "id": "W10",
+      "name": "maintenance pauses build and resumes it",
+      "result": "PASS"
+    },
+    {
+      "id": "W10",
+      "name": "maintenance respects kill switch",
+      "result": "PASS"
+    },
+    {
+      "id": "W10",
+      "name": "second trigger is idempotent",
+      "result": "PASS"
+    },
+    {
+      "id": "W11",
+      "name": "artifacts are immutable",
+      "result": "PASS"
+    },
+    {
+      "id": "W11",
+      "name": "tampered artifact detected before use",
+      "result": "PASS"
+    }
+  ]
+}

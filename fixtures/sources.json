@@ -1,0 +1,7 @@
+{
+  "_note": "Source policy registry (prototype). status 'allowed' sources may be used; everything else is denied.",
+  "synthetic_fixture": {"terms_url": "n/a (synthetic)", "permission_basis": "invented test data", "allowed_operation": "read", "status": "allowed", "last_verified": "2026-12-19"},
+  "founder_notes": {"terms_url": "n/a (founder-supplied)", "permission_basis": "founder-provided", "allowed_operation": "read", "status": "allowed", "last_verified": "2026-12-19"},
+  "reddit_api": {"terms_url": "https://redditinc.com/policies/data-api-terms", "permission_basis": "none: commercial automated research needs written approval", "allowed_operation": "none", "status": "disabled", "last_verified": "2026-12-19"},
+  "play_review_scraper": {"terms_url": "n/a", "permission_basis": "none: scraping competitor reviews is not permitted", "allowed_operation": "none", "status": "disabled", "last_verified": "2026-12-19"}
+}
